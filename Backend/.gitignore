@@ -1,0 +1,4 @@
+.env
+env_tapo/
+__pycache__/
+*.py[cod]
